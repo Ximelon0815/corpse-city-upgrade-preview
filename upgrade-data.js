@@ -33,6 +33,10 @@ const items = {
     "name": "动力搅拌器",
     "icon": "mechanical_mixer"
   },
+  "depot": {
+    "name": "置物台",
+    "icon": "depot"
+  },
   "kelp": {
     "name": "干海带",
     "icon": "dried_kelp"
@@ -113,12 +117,12 @@ const choiceSets = {
       {
         "name": "消毒绷带",
         "icon": "bandage_sterilized",
-        "quantity": 5
+        "quantity": 7
       },
       {
         "name": "肾上腺素",
         "icon": "adrenaline",
-        "quantity": 5
+        "quantity": 3
       }
     ]
   },
@@ -204,6 +208,10 @@ const branches = [
           ],
           [
             "mixer",
+            4
+          ],
+          [
+            "depot",
             4
           ],
           [
@@ -302,7 +310,7 @@ const branches = [
         "requirements": [
           [
             "scrapBlock",
-            15
+            20
           ],
           [
             "plasticSheet",
@@ -343,7 +351,7 @@ const branches = [
           ],
           [
             "scrapBlock",
-            20
+            25
           ],
           [
             "plasticSheet",
