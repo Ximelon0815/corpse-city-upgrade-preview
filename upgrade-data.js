@@ -22,16 +22,16 @@ const items = {
     "icon": "generator"
   },
   "press": {
-    "name": "辊压机",
+    "name": "动力冲压机",
     "icon": "mechanical_press"
   },
   "basin": {
     "name": "搅拌盆",
     "icon": "basin"
   },
-  "whisk": {
-    "name": "搅拌器",
-    "icon": "whisk"
+  "mixer": {
+    "name": "动力搅拌器",
+    "icon": "mechanical_mixer"
   },
   "kelp": {
     "name": "干海带",
@@ -203,7 +203,7 @@ const branches = [
             4
           ],
           [
-            "whisk",
+            "mixer",
             4
           ],
           [
