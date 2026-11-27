@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#181613">
+  <title>据点升级预览 · 尸骸之城</title>
+  <link rel="icon" href="assets/zombie-head.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="upgrade-data.js" defer></script>
+  <script src="tree.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="world-banner">
+      <div class="world-identity">
+        <span class="world-emblem"><img src="assets/zombie-head.png" width="49" height="49" alt=""></span>
+        <div>
+          <p class="world-type">尸骸之城</p>
+          <h1>据点升级</h1>
+          <p class="world-subtitle">机械、救护与生产设施的升级预览</p>
+        </div>
+      </div>
+      <div class="world-stats">
+        <div class="world-stat">
+          <img src="assets/clock.png" alt="" width="28" height="28">
+          <div><span>升级规则</span><strong>每日最多一次</strong></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <section class="tree-panel" aria-labelledby="tree-title">
+        <div class="panel-header">
+          <h2 id="tree-title"><img src="assets/book.png" alt="" width="21" height="21">升级路线</h2>
+          <div class="routes" role="group" aria-label="查看路线">
+            <button type="button" data-route="all" aria-pressed="true">全部</button>
+            <button type="button" data-route="mechanical" aria-pressed="false">机械</button>
+            <button type="button" data-route="medical" aria-pressed="false">救护</button>
+            <button type="button" data-route="production" aria-pressed="false">生产</button>
+          </div>
+        </div>
+        <div class="tree-scroll" tabindex="0" role="region" aria-label="据点升级树，可横向滚动">
+          <div class="tree">
+            <div class="tree-root">
+              <img src="assets/zombie-head.png" alt="" width="32" height="32">
+              <div><strong>初始据点</strong><span>各路线从一级开始</span></div>
+            </div>
+            <div class="trunk" aria-hidden="true"></div>
+            <div class="branches" id="branches"></div>
+          </div>
+        </div>
+        <div class="panel-footer">
+          <p class="preview-help">选择格子查看升级效果和所需材料。</p>
+        </div>
+      </section>
+
+      <aside class="inspector" aria-labelledby="detail-title" id="upgrade-detail">
+        <div class="inspector-top">
+          <img src="assets/paper.png" alt="" width="18" height="18"><h2>升级详情</h2>
+          <a class="tree-return" href="#tree-title">返回树图</a>
+        </div>
+        <div class="detail-content" id="details" aria-live="polite"></div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
